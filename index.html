@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tally Result</title>
+</head>
+<body>
+  <h2>Contestant 1</h2>
+  Talent: <input type="text" id="talent1"><br>
+  Production: <input type="text" id="production1"><br>
+  Gown: <input type="text" id="gown1"><br>
+  Total: <span id="total1"></span><br>
+  <button onclick="saveContestant(1)">SAVE</button>
+  <hr>
+
+  <h2>Contestant 2</h2>
+  Talent: <input type="text" id="talent2"><br>
+  Production: <input type="text" id="production2"><br>
+  Gown: <input type="text" id="gown2"><br>
+  Total: <span id="total2"></span><br>
+  <button onclick="saveContestant(2)">SAVE</button>
+  <hr>
+
+  <h2>Contestant 3</h2>
+  Talent: <input type="text" id="talent3"><br>
+  Production: <input type="text" id="production3"><br>
+  Gown: <input type="text" id="gown3"><br>
+  Total: <span id="total3"></span><br>
+  <button onclick="saveContestant(3)">SAVE</button>
+  <hr>
+
+  <button onclick="showRanking()">SHOW RANKING</button>
+
+  <script src="compare.js"></script>
+</body>
+</html>
